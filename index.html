@@ -1,0 +1,1083 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="style.css">
+  <title>Buying New Scooty & Bikes</title>
+</head>
+
+<body>
+
+  <nav class="navbar navbar-expand-lg navbar-light bg-light">
+    <div class="container-fluid">
+
+      <!-- Offcanvas Toggle -->
+      <a class="btn btn-dark me-2" data-bs-toggle="offcanvas" href="#offcanvasExample" role="button"
+        aria-controls="offcanvasExample">
+        <i class="fa-solid fa-bars"></i>
+      </a>
+
+      <!-- Brand -->
+      <a class="navbar-brand" href="#">
+        BikeStore
+      </a>
+
+      <!-- Right Side: Map, Language, Search, Login -->
+      <div class="d-flex align-items-center ms-auto gap-2">
+        <div class="search-container">
+          <input class="form-control" type="search" placeholder="Search" aria-label="Search">
+          <i class="fa-solid fa-magnifying-glass"></i>
+        </div>
+
+        <button type="button" class="btn btn-link"><i class="fa-solid fa-location-dot"></i></button>
+        <button type="button" class="btn btn-link"><i class="fa-solid fa-language"></i></button>
+
+        <!-- Search -->
+
+        <button type="button" class="btn login-btn">Login</button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Offcanvas Example -->
+  <!-- Offcanvas -->
+  <div class="offcanvas offcanvas-start" tabindex="-1" id="offcanvasExample" aria-labelledby="offcanvasExampleLabel">
+    <div class="offcanvas-header">
+      <h5 class="offcanvas-title" id="offcanvasExampleLabel">Home</h5>
+      <button type="button" class="btn-close text-reset" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+    </div>
+
+    <div class="offcanvas-body">
+      <ul class="navbar-nav">
+        <li class="nav-item">
+          <a class="nav-link" href="#">Home</a>
+        </li>
+
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" id="dropdown1" role="button" data-bs-toggle="dropdown"
+            aria-expanded="false">
+            Services
+          </a>
+          <ul class="dropdown-menu" aria-labelledby="dropdown1">
+            <li><a class="dropdown-item" href="#">Web Development</a></li>
+            <li><a class="dropdown-item" href="#">Mobile App</a></li>
+            <li>
+              <hr class="dropdown-divider">
+            </li>
+            <li><a class="dropdown-item" href="#">More...</a></li>
+          </ul>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="#">About</a>
+        </li>
+
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" id="dropdown2" role="button" data-bs-toggle="dropdown"
+            aria-expanded="false">
+            Products
+          </a>
+          <ul class="dropdown-menu" aria-labelledby="dropdown2">
+            <li><a class="dropdown-item" href="#">Action</a></li>
+            <li><a class="dropdown-item" href="#">Another action</a></li>
+            <li>
+              <hr class="dropdown-divider">
+            </li>
+            <li><a class="dropdown-item" href="#">Something else</a></li>
+          </ul>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="#">Contact</a>
+        </li>
+      </ul>
+
+      <!-- Download Section -->
+      <div class="download-section mt-4">
+        <h6>Download Mobile App</h6>
+        <div class="d-flex gap-2 mt-2">
+          <img src="images3/download.png" alt="App Store" class="download-btn">
+          <img src="images3/google.png" alt="Google Play" class="download-btn">
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Hero Section Start -->
+  <section class="hero-section d-flex align-items-center text-center text-white">
+    <div class="container">
+      <h1 class="display-4 fw-bold mb-4">Find What You Need</h1>
+      <p class="lead mb-5">Search through our resources, services, and more!</p>
+      <div class="d-flex justify-content-center">
+        <form class="search-box d-flex flex-column flex-sm-row w-50 w-sm-75 w-md-50">
+          <input class="form-control" type="search" placeholder="Search harley davidson etc..." aria-label="Search">
+          <button class="btn btn-danger" type="submit">Search</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section class="featured-bikes py-5">
+    <div class="container">
+
+      <h5 class="mb-4">Featured Bikes</h5>
+
+      <!-- Tabs -->
+      <ul class="nav nav-pills mb-4" id="pills-tab" role="tablist">
+        <li class="nav-item" role="presentation">
+          <button class="nav-link active" id="pills-trending-tab" data-bs-toggle="pill" data-bs-target="#pills-trending"
+            type="button" role="tab" aria-controls="pills-trending" aria-selected="true">Trending</button>
+        </li>
+        <li class="nav-item" role="presentation">
+          <button class="nav-link" id="pills-popular-tab" data-bs-toggle="pill" data-bs-target="#pills-popular"
+            type="button" role="tab" aria-controls="pills-popular" aria-selected="false">Popular</button>
+        </li>
+        <li class="nav-item" role="presentation">
+          <button class="nav-link" id="pills-electric-tab" data-bs-toggle="pill" data-bs-target="#pills-electric"
+            type="button" role="tab" aria-controls="pills-electric" aria-selected="false">Electric</button>
+        </li>
+        <li class="nav-item" role="presentation">
+          <button class="nav-link" id="pills-upcoming-tab" data-bs-toggle="pill" data-bs-target="#pills-upcoming"
+            type="button" role="tab" aria-controls="pills-upcoming" aria-selected="false">Upcoming</button>
+        </li>
+      </ul>
+
+      <!-- Tab Content -->
+      <div class="tab-content" id="pills-tabContent">
+
+        <!-- Trending Tab -->
+        <div class="tab-pane fade show active" id="pills-trending" role="tabpanel" aria-labelledby="pills-trending-tab">
+          <div id="trendingCarousel" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-inner">
+
+              <!-- Slide 1 -->
+              <div class="carousel-item active">
+                <div class="row g-3">
+                  <div class="col-md-4">
+                    <div class="card bike-card">
+                      <img src="images3/splendor-plus-right-side-view-2.avif" class="card-img-top" alt="Bike 1">
+                      <div class="card-body text-center">
+                        <h5 class="card-title"> Hero Splendor Plus</h5>
+                        <p class="card-text">77750 onwards</p>
+                        <p class="card-text">Avg.Ex-showroom Price</p>
+                        <button type="button" class="btn btn-outline-success">Check on Road Price</button>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-md-4">
+                    <div class="card bike-card">
+                      <img src="images3/apache-160-right-side-view.avif" class="card-img-top" alt="Bike 2">
+                      <div class="card-body text-center">
+                        <h5 class="card-title">Tvs Apache Rtr-160 4v</h5>
+                        <p class="card-text">125000 onwards</p>
+                        <p class="card-text">Avg.Ex-showroom Price</p>
+                        <button type="button" class="btn btn-outline-success">Check on Road Price</button>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-md-4">
+                    <div class="card bike-card">
+                      <img src="images3/sp-125-right-side-view-3.avif" class="card-img-top" alt="Bike 3">
+                      <div class="card-body text-center">
+                        <h5 class="card-title"> Honda SP 125</h5>
+                        <p class="card-text">87000 onwards</p>
+                        <p class="card-text">Avg.Ex-showroom Price</p>
+                        <button type="button" class="btn btn-outline-success">Check on Road Price</button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Slide 2 -->
+              <div class="carousel-item">
+                <div class="row g-3">
+                  <div class="col-md-4">
+                    <div class="card bike-card">
+                      <img src="images3/hunter-350-2025-right-side-view-2.avif" class="card-img-top" alt="Bike 4">
+                      <div class="card-body text-center">
+                        <h5 class="card-title">Royal Enfiled Hunter 350</h5>
+                        <p class="card-text">145000 onwards</p>
+                        <p class="card-text">Avg.Ex-showroom Price</p>
+                        <button type="button" class="btn btn-outline-success rounded-5">Check on Road Price</button>
+
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-md-4">
+                    <div class="card bike-card">
+                      <img src="images3/destini-110-right-side-view.avif" class="card-img-top" alt="Bike 5">
+                      <div class="card-body text-center">
+                        <h5 class="card-title"> Hero Destini-110</h5>
+                        <p class="card-text">77750 onwards</p>
+                        <p class="card-text">Avg.Ex-showroom Price</p>
+                        <button type="button" class="btn btn-outline-success">Check on Road Price</button>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-md-4">
+                    <div class="card bike-card">
+                      <img src="images3/classic-350-right-side-view-62.avif" class="card-img-top" alt="Bike 6">
+                      <div class="card-body text-center">
+                        <h5 class="card-title">Royal Enfield Classic 350</h5>
+                        <p class="card-text">235000 onwards</p>
+                        <p class="card-text">Avg.Ex-showroom Price</p>
+                        <button type="button" class="btn btn-outline-success">Check on Road Price</button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Popular Tab -->
+        <div class="tab-pane fade" id="pills-popular" role="tabpanel" aria-labelledby="pills-popular-tab">
+          <p>Popular bikes carousel goes here...</p>
+        </div>
+
+        <!-- Electric Tab -->
+        <div class="tab-pane fade" id="pills-electric" role="tabpanel" aria-labelledby="pills-electric-tab">
+          <p>Electric bikes carousel goes here...</p>
+        </div>
+
+        <!-- Upcoming Tab -->
+        <div class="tab-pane fade" id="pills-upcoming" role="tabpanel" aria-labelledby="pills-upcoming-tab">
+          <p>Upcoming bikes carousel goes here...</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+
+  <section class="featured-bikes py-4">
+    <div class="container">
+
+      <h5 class="mb-4">Get Offers on Popular Bikes</h5>
+
+      <div id="trendingCarousel" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-inner">
+
+          <!-- Slide 1 -->
+          <div class="carousel-item active">
+            <div class="row g-3">
+              <div class="col-md-3">
+                <div class="card bike-card">
+                  <img src="images3/splendor-plus-right-side-view-2.avif" class="card-img-top" alt="Bike 1">
+                  <div class="card-body text-center">
+                    <h5 class="card-title" style="font-size:15px;color: #000;">Hero Splendor plus 110</h5>
+                    <p class="card-text">2,35,000 onwards</p>
+                    <hr>
+                    <p class="card-text" style="color: blue;">Get Best Offers</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-md-3">
+                <div class="card bike-card">
+                  <img src="images3/xtreme-right-side-view-2.avif" class="card-img-top" alt="Bike 2">
+                  <div class="card-body text-center">
+                    <h5 class="card-title" style="font-size:15px;color: #000;">Hero Xtreme 160</h5>
+                    <p class="card-text">2,35,000 onwards</p>
+                    <hr>
+                    <p class="card-text" style="color: blue;">Get Best Offers</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-md-3">
+                <div class="card bike-card">
+                  <img src="images3/rizta-right-side-view-3.avif" class="card-img-top" alt="Bike 3">
+                  <div class="card-body text-center">
+                    <h5 class="card-title" style="font-size:15px;color: #000;">Arther Rizta</h5>
+                    <p class="card-text">2,35,000 onwards</p>
+                    <hr>
+                    <p class="card-text" style="color: blue;">Get Best Offers</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-md-3">
+                <div class="card bike-card">
+                  <img src="images3/hunter-350-2025-right-side-view-2.avif" class="card-img-top" alt="Bike 4">
+                  <div class="card-body text-center">
+                    <h5 class="card-title" style="font-size:15px;color: #000;">Royal Enfield Hunter 350</h5>
+                    <p class="card-text">2,35,000 onwards</p>
+                    <hr>
+                    <p class="card-text" style="color: blue;">Get Best Offers</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Slide 2 -->
+          <div class="carousel-item">
+            <div class="row g-3">
+              <div class="col-md-3">
+                <div class="card bike-card">
+                  <img src="images3/s1-x-gen-3-left-side-view-2.avif" class="card-img-top" alt="Bike 5">
+                  <div class="card-body text-center">
+                    <h5 class="card-title" style="font-size:15px;color: #000;">OLA S1X</h5>
+                    <p class="card-text">2,35,000 onwards</p>
+                    <hr>
+                    <p class="card-text" style="color: blue;">Get Best Offers</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-md-3">
+                <div class="card bike-card">
+                  <img src="images3/classic-350-right-side-view-62.avif" class="card-img-top" alt="Bike 6">
+                  <div class="card-body text-center">
+                    <h5 class="card-title" style="font-size:15px;color: #000;">Royal Enfield Classic 350</h5>
+                    <p class="card-text">2,35,000 onwards</p>
+                    <hr>
+                    <p class="card-text" style="color: blue;">Get Best Offers</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-md-3">
+                <div class="card bike-card">
+                  <img src="images3/sp-125-right-side-view-3.avif" class="card-img-top" alt="Bike 7">
+                  <div class="card-body text-center">
+                    <h5 class="card-title" style="font-size:15px;color: #000;">Honda SP 125</h5>
+                    <p class="card-text">2,35,000 onwards</p>
+                    <hr>
+                    <p class="card-text" style="color: blue;">Get Best Offers</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-md-3">
+                <div class="card bike-card">
+                  <img src="images3/s1-pro-gen-2-right-side-view.avif" class="card-img-top" alt="Bike 8">
+                  <div class="card-body text-center">
+                    <h5 class="card-title" style="font-size:15px;color: #000;">OLA S1 Pro 2nd Gen</h5>
+                    <p class="card-text">2,35,000 onwards</p>
+                    <hr>
+                    <p class="card-text" style="color: blue;">Get Best Offers</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="featured-bikes py-5">
+    <div class="container">
+
+      <h5 class="mb-4 text-center">Browse Bikes By</h5>
+
+      <!-- Tabs -->
+      <ul class="nav nav-pills justify-content-center mb-4" id="pills-tab" role="tablist">
+        <li class="nav-item" role="presentation">
+          <button class="nav-link active" id="brands-tab" data-bs-toggle="pill" data-bs-target="#brands" type="button"
+            role="tab" aria-controls="brands" aria-selected="true">Brands</button>
+        </li>
+        <li class="nav-item" role="presentation">
+          <button class="nav-link" id="budget-tab" data-bs-toggle="pill" data-bs-target="#budget" type="button"
+            role="tab" aria-controls="budget" aria-selected="false">Budget</button>
+        </li>
+        <li class="nav-item" role="presentation">
+          <button class="nav-link" id="displacement-tab" data-bs-toggle="pill" data-bs-target="#displacement"
+            type="button" role="tab" aria-controls="displacement" aria-selected="false">Displacement</button>
+        </li>
+        <li class="nav-item" role="presentation">
+          <button class="nav-link" id="offers-tab" data-bs-toggle="pill" data-bs-target="#offers" type="button"
+            role="tab" aria-controls="offers" aria-selected="false">Offers</button>
+        </li>
+      </ul>
+
+      <!-- Tab Content -->
+      <div class="tab-content" id="pills-tabContent">
+
+        <!-- Brands Tab -->
+        <div class="tab-pane fade show active" id="brands" role="tabpanel" aria-labelledby="brands-tab">
+          <div class="row g-3 justify-content-center">
+            <div class="col-6 col-md-2"><img src="images3/honda logo.avif" class="img-fluid rounded" alt="Brand 1">Honda</div>
+            <div class="col-6 col-md-2"><img src="images3/bajaj logo.avif" class="img-fluid rounded" alt="Brand 2">Bajaj</div>
+            <div class="col-6 col-md-2"><img src="images3/tvs logo.avif" class="img-fluid rounded" alt="Brand 3">TVS</div>
+            <div class="col-6 col-md-2"><img src="images3/royal logo.avif" class="img-fluid rounded" alt="Brand 4">Royal Enfield</div>
+            <div class="col-6 col-md-2"><img src="images3/hero logo.avif" class="img-fluid rounded" alt="Brand 5">Hero</div>
+            <div class="col-6 col-md-2"><img src="images3/yamaha logo.avif" class="img-fluid rounded" alt="Brand 1">Yamaha</div>
+            <div class="col-6 col-md-2"><img src="images3/ktm logo.avif" class="img-fluid rounded" alt="Brand 2">KTM</div>
+            <div class="col-6 col-md-2"><img src="images3/suzuki logo.avif" class="img-fluid rounded" alt="Brand 3">Suzuki</div>
+            <div class="col-6 col-md-2"><img src="images3/kawasaki logo.avif" class="img-fluid rounded" alt="Brand 4">Kawasaki</div>
+            <div class="col-6 col-md-2"><img src="images3/jawa.avif" class="img-fluid rounded" alt="Brand 5">Jawa</div>
+            <div class="col-6 col-md-2"><img src="images3/ola.avif" class="img-fluid rounded" alt="Brand 4">OLA</div>
+            <div class="col-6 col-md-2"><img src="images3/ather.avif" class="img-fluid rounded" alt="Brand 5">ATHER</div>
+          </div>
+          <div class="text-center mt-3">
+            <a href="brands.html" class="btn btn-primary">View More</a>
+          </div>
+        </div>
+
+        <!-- Budget Tab -->
+        <div class="tab-pane fade" id="budget" role="tabpanel" aria-labelledby="budget-tab">
+          <div class="row g-3 justify-content-center">
+            <div class="col-6 col-md-2">
+            <button type="button" class="btn btn-outline-secondary">Secondary</button>
+            </div>
+            <div class="col-6 col-md-2">
+            <button type="button" class="btn btn-outline-secondary">Secondary</button>
+            </div>
+            <div class="col-6 col-md-2">
+            <button type="button" class="btn btn-outline-secondary">Secondary</button>
+            </div>
+            <div class="col-6 col-md-2">
+            <button type="button" class="btn btn-outline-secondary">Secondary</button>
+            </div>
+            <div class="col-6 col-md-2">
+            <button type="button" class="btn btn-outline-secondary">Secondary</button>
+            </div>
+            <div class="col-6 col-md-2">
+            <button type="button" class="btn btn-outline-secondary">Secondary</button>
+            </div>
+            <div class="col-6 col-md-2">
+            <button type="button" class="btn btn-outline-secondary">Secondary</button>
+            </div>
+            <div class="col-6 col-md-2">
+            <button type="button" class="btn btn-outline-secondary">Secondary</button>
+            </div>
+            
+          </div>
+          <div class="text-center mt-3">
+            <a href="budget.html" class="btn btn-primary">View More</a>
+          </div>
+        </div>
+
+        <!-- Displacement Tab -->
+        <div class="tab-pane fade" id="displacement" role="tabpanel" aria-labelledby="displacement-tab">
+          <div class="row g-3 justify-content-center">
+            <div class="col-6 col-md-2">
+            <button type="button" class="btn btn-outline-secondary">Secondary</button>
+            </div>
+            <div class="col-6 col-md-2">
+            <button type="button" class="btn btn-outline-secondary">Secondary</button>
+            </div>
+            <div class="col-6 col-md-2">
+            <button type="button" class="btn btn-outline-secondary">Secondary</button>
+            </div>
+            <div class="col-6 col-md-2">
+            <button type="button" class="btn btn-outline-secondary">Secondary</button>
+            </div>
+            <div class="col-6 col-md-2">
+            <button type="button" class="btn btn-outline-secondary">Secondary</button>
+            </div>
+            <div class="col-6 col-md-2">
+            <button type="button" class="btn btn-outline-secondary">Secondary</button>
+            </div>
+            <div class="col-6 col-md-2">
+            <button type="button" class="btn btn-outline-secondary">Secondary</button>
+            </div>
+            <div class="col-6 col-md-2">
+            <button type="button" class="btn btn-outline-secondary">Secondary</button>
+            </div>
+          </div>
+          <div class="text-center mt-3">
+            <a href="displacement.html" class="btn btn-primary">View More</a>
+          </div>
+        </div>
+
+        <!-- Offers Tab -->
+        <div class="tab-pane fade" id="offers" role="tabpanel" aria-labelledby="offers-tab">
+          <div class="row g-3 justify-content-center">
+            <div class="col-6 col-md-2"><img src="images/offer1.jpg" class="img-fluid rounded" alt="Offer 1"></div>
+            <div class="col-6 col-md-2"><img src="images/offer2.jpg" class="img-fluid rounded" alt="Offer 2"></div>
+            <div class="col-6 col-md-2"><img src="images/offer3.jpg" class="img-fluid rounded" alt="Offer 3"></div>
+            <div class="col-6 col-md-2"><img src="images/offer4.jpg" class="img-fluid rounded" alt="Offer 4"></div>
+            <div class="col-6 col-md-2"><img src="images/offer5.jpg" class="img-fluid rounded" alt="Offer 5"></div>
+          </div>
+          <div class="text-center mt-3">
+            <a href="offers.html" class="btn btn-primary">View More</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Hero Section -->
+  <section class="hero-section1 d-flex align-items-center text-center text-white">
+    <div class="container">
+      <h5 class="mb-3">Check On-Road Price</h5>
+      <div class="one">
+        <!-- Search Box -->
+        <div class="input-group mb-3 mx-auto hero-search">
+          <span class="input-group-text">
+            <i class="fa-solid fa-magnifying-glass"></i>
+          </span>
+          <input type="search" class="form-control" placeholder="Search your bike or scooter..." aria-label="Search">
+        </div>
+
+        <!-- Select Dropdown -->
+        <div class="select-wrapper mx-auto mb-3" style="max-width: 400px;">
+          <select class="form-select form-select-lg">
+            <option selected>Select Your City</option>
+            <option value="1">Delhi</option>
+            <option value="2">Mumbai</option>
+            <option value="3">Bangalore</option>
+            <option value="4">Chennai</option>
+            <option value="5">Kolkata</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Tagline -->
+      <p class="lead">Check the on-road price of bikes & scooters in your city instantly </p>
+    </div>
+  </section>
+
+  <section class="featured-bikes py-5">
+    <div class="container">
+
+      <h5 class="mb-4">Trending Scooty&BIkes of 2025</h5>
+
+      <!-- Tabs -->
+      <ul class="nav nav-pills mb-4" id="pills-tab" role="tablist">
+        <li class="nav-item" role="presentation">
+          <button class="nav-link active" id="pills-trending-tab" data-bs-toggle="pill" data-bs-target="#pills-trending"
+            type="button" role="tab" aria-controls="pills-trending" aria-selected="true">Scooter</button>
+        </li>
+        <li class="nav-item" role="presentation">
+          <button class="nav-link" id="pills-popular-tab" data-bs-toggle="pill" data-bs-target="#pills-popular"
+            type="button" role="tab" aria-controls="pills-popular" aria-selected="false">Best Milege Bikes</button>
+        </li>
+        <li class="nav-item" role="presentation">
+          <button class="nav-link" id="pills-electric-tab" data-bs-toggle="pill" data-bs-target="#pills-electric"
+            type="button" role="tab" aria-controls="pills-electric" aria-selected="false">Sports</button>
+        </li>
+        <li class="nav-item" role="presentation">
+          <button class="nav-link" id="pills-upcoming-tab" data-bs-toggle="pill" data-bs-target="#pills-upcoming"
+            type="button" role="tab" aria-controls="pills-upcoming" aria-selected="false">Cruisers</button>
+        </li>
+      </ul>
+
+      <!-- Tab Content -->
+      <div class="tab-content" id="pills-tabContent">
+
+        <!-- Trending Tab -->
+        <div class="tab-pane fade show active" id="pills-trending" role="tabpanel" aria-labelledby="pills-trending-tab">
+          <div id="trendingCarousel" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-inner">
+
+              <!-- Slide 1 -->
+              <div class="carousel-item active">
+                <div class="row g-3">
+                  <div class="col-md-4">
+                    <div class="card bike-card">
+                      <img src="images3/splendor-plus-right-side-view-2.avif" class="card-img-top" alt="Bike 1">
+                      <div class="card-body text-center">
+                        <h5 class="card-title"> Hero Splendor Plus</h5>
+                        <p class="card-text">77750 onwards</p>
+                        <p class="card-text">Avg.Ex-showroom Price</p>
+                        <button type="button" class="btn btn-outline-success">Check on Road Price</button>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-md-4">
+                    <div class="card bike-card">
+                      <img src="images3/apache-160-right-side-view.avif" class="card-img-top" alt="Bike 2">
+                      <div class="card-body text-center">
+                        <h5 class="card-title">Tvs Apache Rtr-160 4v</h5>
+                        <p class="card-text">125000 onwards</p>
+                        <p class="card-text">Avg.Ex-showroom Price</p>
+                        <button type="button" class="btn btn-outline-success">Check on Road Price</button>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-md-4">
+                    <div class="card bike-card">
+                      <img src="images3/sp-125-right-side-view-3.avif" class="card-img-top" alt="Bike 3">
+                      <div class="card-body text-center">
+                        <h5 class="card-title"> Honda SP 125</h5>
+                        <p class="card-text">87000 onwards</p>
+                        <p class="card-text">Avg.Ex-showroom Price</p>
+                        <button type="button" class="btn btn-outline-success">Check on Road Price</button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                 <div class="mt-3">
+            <a href="#" class="fw-bold">All News &gt;</a>
+          </div>
+              </div>
+
+              <!-- Slide 2 -->
+              <div class="carousel-item">
+                <div class="row g-3">
+                  <div class="col-md-4">
+                    <div class="card bike-card">
+                      <img src="images3/hunter-350-2025-right-side-view-2.avif" class="card-img-top" alt="Bike 4">
+                      <div class="card-body text-center">
+                        <h5 class="card-title">Royal Enfiled Hunter 350</h5>
+                        <p class="card-text">145000 onwards</p>
+                        <p class="card-text">Avg.Ex-showroom Price</p>
+                        <button type="button" class="btn btn-outline-success rounded-5">Check on Road Price</button>
+
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-md-4">
+                    <div class="card bike-card">
+                      <img src="images3/destini-110-right-side-view.avif" class="card-img-top" alt="Bike 5">
+                      <div class="card-body text-center">
+                        <h5 class="card-title"> Hero Destini-110</h5>
+                        <p class="card-text">77750 onwards</p>
+                        <p class="card-text">Avg.Ex-showroom Price</p>
+                        <button type="button" class="btn btn-outline-success">Check on Road Price</button>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-md-4">
+                    <div class="card bike-card">
+                      <img src="images3/classic-350-right-side-view-62.avif" class="card-img-top" alt="Bike 6">
+                      <div class="card-body text-center">
+                        <h5 class="card-title">Royal Enfield Classic 350</h5>
+                        <p class="card-text">235000 onwards</p>
+                        <p class="card-text">Avg.Ex-showroom Price</p>
+                        <button type="button" class="btn btn-outline-success">Check on Road Price</button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Popular Tab -->
+        <div class="tab-pane fade" id="pills-popular" role="tabpanel" aria-labelledby="pills-popular-tab">
+          <p>Popular bikes carousel goes here...</p>
+        </div>
+
+        <!-- Electric Tab -->
+        <div class="tab-pane fade" id="pills-electric" role="tabpanel" aria-labelledby="pills-electric-tab">
+          <p>Electric bikes carousel goes here...</p>
+        </div>
+
+        <!-- Upcoming Tab -->
+        <div class="tab-pane fade" id="pills-upcoming" role="tabpanel" aria-labelledby="pills-upcoming-tab">
+          <p>Upcoming bikes carousel goes here...</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+<section class="py-5">
+  <div class="container">
+    <h3 class="mb-4">Compare Bikes</h3>
+
+    <!-- Carousel -->
+    <div id="bikeCompareCarousel" class="carousel slide" data-bs-ride="carousel">
+      <div class="carousel-inner">
+
+        <!-- Slide 1 -->
+        <div class="carousel-item active">
+          <div class="row">
+
+            <!-- Pair 1 -->
+            <div class="col-md-4">
+              <div class="card p-3 text-center">
+                <div class="d-flex justify-content-between align-items-center">
+                  <div>
+                    <img src="images3/hunter.avif" class="img-fluid" alt="Bike 1">
+                    <h6 class="mt-2">Royal Enfield Hunter 350</h6>
+                    <p class="mb-1">₹1,37,648</p>
+                  </div>
+                  <div class="fw-bold text-danger px-2">VS</div>
+                  <div>
+                    <img src="images3/bullet.avif" class="img-fluid" alt="Bike 2">
+                    <h6 class="mt-2">Royal Enfield Bullet 350</h6>
+                    <p class="mb-1">₹1,62,170</p>
+                  </div>
+                </div>
+                <button class="btn btn-outline-primary mt-3">Hunter 350 vs Bullet 350</button>
+              </div>
+            </div>
+
+            <!-- Pair 2 -->
+            <div class="col-md-4">
+              <div class="card p-3 text-center">
+                <div class="d-flex justify-content-between align-items-center">
+                  <div>
+                    <img src="images3/classic.avif" class="img-fluid" alt="Bike 3">
+                    <h6 class="mt-2">Royal Enfield Classic 350</h6>
+                    <p class="mb-1">₹1,81,129</p>
+                  </div>
+                  <div class="fw-bold text-danger px-2">VS</div>
+                  <div>
+                    <img src="images3/honda.avif" class="img-fluid" alt="Bike 4">
+                    <h6 class="mt-2">Honda CB350</h6>
+                    <p class="mb-1">₹1,82,769</p>
+                  </div>
+                </div>
+                <button class="btn btn-outline-primary mt-3">Classic 350 vs CB350</button>
+              </div>
+            </div>
+
+            <!-- Pair 3 -->
+            <div class="col-md-4">
+              <div class="card p-3 text-center">
+                <div class="d-flex justify-content-between align-items-center">
+                  <div>
+                    <img src="images3/splendor-plus-right-side-view-2.avif" class="img-fluid" alt="Bike 5">
+                    <h6 class="mt-2">Hero Splendor Plus</h6>
+                    <p class="mb-1">₹73,523</p>
+                  </div>
+                  <div class="fw-bold text-danger px-2">VS</div>
+                  <div>
+                    <img src="images3/hf.avif" class="img-fluid" alt="Bike 6">
+                    <h6 class="mt-2">Hero HF Deluxe</h6>
+                    <p class="mb-1">₹58,038</p>
+                  </div>
+                </div>
+                <button class="btn btn-outline-primary mt-3">Splendor Plus vs HF Deluxe</button>
+              </div>
+            </div>
+
+
+             <div class="mt-3">
+            <a href="#" class="fw-bold">All News &gt;</a>
+          </div>
+          </div>
+        </div>
+
+        
+
+        <!-- Slide 2 -->
+        <div class="carousel-item">
+          <div class="row">
+            <div class="col-md-4">
+              <div class="card p-3 text-center">
+                <div class="d-flex justify-content-between align-items-center">
+                  <div>
+                    <img src="images3/hunter.avif" class="img-fluid" alt="Bike 1">
+                    <h6 class="mt-2">Royal Enfield Hunter 350</h6>
+                    <p class="mb-1">₹1,37,648</p>
+                  </div>
+                  <div class="fw-bold text-danger px-2">VS</div>
+                  <div>
+                    <img src="images3/bullet.avif" class="img-fluid" alt="Bike 2">
+                    <h6 class="mt-2">Royal Enfield Bullet 350</h6>
+                    <p class="mb-1">₹1,62,170</p>
+                  </div>
+                </div>
+                <button class="btn btn-outline-primary mt-3">Hunter 350 vs Bullet 350</button>
+              </div>
+            </div>
+
+            <!-- Pair 2 -->
+            <div class="col-md-4">
+              <div class="card p-3 text-center">
+                <div class="d-flex justify-content-between align-items-center">
+                  <div>
+                    <img src="images3/classic.avif" class="img-fluid" alt="Bike 3">
+                    <h6 class="mt-2">Royal Enfield Classic 350</h6>
+                    <p class="mb-1">₹1,81,129</p>
+                  </div>
+                  <div class="fw-bold text-danger px-2">VS</div>
+                  <div>
+                    <img src="images3/honda.avif" class="img-fluid" alt="Bike 4">
+                    <h6 class="mt-2">Honda CB350</h6>
+                    <p class="mb-1">₹1,82,769</p>
+                  </div>
+                </div>
+                <button class="btn btn-outline-primary mt-3">Classic 350 vs CB350</button>
+              </div>
+            </div>
+
+            <!-- Pair 3 -->
+            <div class="col-md-4">
+              <div class="card p-3 text-center">
+                <div class="d-flex justify-content-between align-items-center">
+                  <div>
+                    <img src="images3/splendor-plus-right-side-view-2.avif" class="img-fluid" alt="Bike 5">
+                    <h6 class="mt-2">Hero Splendor Plus</h6>
+                    <p class="mb-1">₹73,523</p>
+                  </div>
+                  <div class="fw-bold text-danger px-2">VS</div>
+                  <div>
+                    <img src="images3/hf.avif" class="img-fluid" alt="Bike 6">
+                    <h6 class="mt-2">Hero HF Deluxe</h6>
+                    <p class="mb-1">₹58,038</p>
+                  </div>
+                </div>
+                <button class="btn btn-outline-primary mt-3">Splendor Plus vs HF Deluxe</button>
+              </div>
+            </div>
+
+             <div class="mt-3">
+            <a href="#" class="fw-bold">All News &gt;</a>
+          </div>
+
+          </div>
+        </div>
+
+            
+
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<div class="container my-5">
+      <!-- Heading -->
+      <h3>User Reviews</h3>
+      <p class="text-muted">3000+ unbiased, verified reviews from bike owners. Know the pros and cons of 200+ bike models from real owners.</p>
+      
+      <!-- Search -->
+      <div class="input-group mb-4">
+        <span class="input-group-text"><i class="fa fa-search"></i></span>
+        <input type="text" class="form-control" placeholder="Search bike e.g. Bajaj Dominar 400">
+      </div>
+
+      <!-- Recently Added -->
+      <h5 class="mb-3">Recently Added Reviews</h5>
+
+      <!-- Carousel -->
+      <div id="reviewCarousel" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-inner">
+          
+          <!-- Slide 1 -->
+          <div class="carousel-item active">
+            <div class="row g-4">
+              <!-- Card 1 -->
+              <div class="col-md-4">
+                <div class="review-card text-center">
+                  <div class="review-avatar"><i class="fa fa-user"></i></div>
+                  <h6>Sujay</h6>
+                  <p class="text-muted">Review on <b>Hero Xtreme 125R</b></p>
+                  <div class="stars">
+                    ★★★★☆
+                  </div>
+                  <small class="text-muted">2 weeks ago</small>
+                  <p class="review-text">“After completing 1 year and riding about 12,000 km with my Hero Xtre...”</p>
+                  <a href="#">Read Full Review</a>
+                </div>
+              </div>
+
+              <!-- Card 2 -->
+              <div class="col-md-4">
+                <div class="review-card text-center">
+                  <div class="review-avatar"><i class="fa fa-user"></i></div>
+                  <h6>Rakesh</h6>
+                  <p class="text-muted">Review on <b>Hero Pleasure +</b></p>
+                  <div class="stars">
+                    ★★★★★
+                  </div>
+                  <small class="text-muted">21 hours ago</small>
+                  <p class="review-text">“Best scooter I have ever seen in my entire life, very good mileage...”</p>
+                  <a href="#">Read Full Review</a>
+                </div>
+              </div>
+
+              <!-- Card 3 -->
+              <div class="col-md-4">
+                <div class="review-card text-center">
+                  <div class="review-avatar"><i class="fa fa-user"></i></div>
+                  <h6>Ramesh</h6>
+                  <p class="text-muted">Review on <b>OLA S1 Z</b></p>
+                  <div class="stars">
+                    ★★★★★
+                  </div>
+                  <small class="text-muted">21 hours ago</small>
+                  <p class="review-text">“This Ola scooter is best for middle-class person who rides daily...”</p>
+                  <a href="#">Read Full Review</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- You can add more carousel-item here for more reviews -->
+          
+        </div>
+
+      </div>
+</div>
+
+
+<div class="container my-5">
+
+      <!-- Section Heading -->
+      <h4 class="mb-3">Latest Updates</h4>
+      
+      <!-- Tabs -->
+      <ul class="nav nav-tabs mb-4" id="updateTabs" role="tablist">
+        <li class="nav-item" role="presentation">
+          <button class="nav-link active" id="news-tab" data-bs-toggle="tab" data-bs-target="#news" type="button" role="tab">NEWS</button>
+        </li>
+        <li class="nav-item" role="presentation">
+          <button class="nav-link" id="reviews-tab" data-bs-toggle="tab" data-bs-target="#reviews" type="button" role="tab">EXPERT REVIEWS</button>
+        </li>
+        <li class="nav-item" role="presentation">
+          <button class="nav-link" id="videos-tab" data-bs-toggle="tab" data-bs-target="#videos" type="button" role="tab">VIDEOS</button>
+        </li>
+      </ul>
+
+      <!-- Tab Content -->
+      <div class="tab-content" id="updateTabsContent">
+        
+        <!-- NEWS Tab -->
+        <div class="tab-pane fade show active" id="news" role="tabpanel">
+          <div class="row g-4">
+            <!-- Card 1 -->
+            <div class="col-md-4">
+              <div class="news-card">
+                <img src="images3/images1.avif" alt="Bike News">
+                <div class="news-card-body">
+                  <h6>EXCLUSIVE: Brixton Crossfire 500 Storr to be Launched at India Bike Week 2025</h6>
+                  <div class="news-meta">By Ajinkya Lad · 2 hours ago</div>
+                  <p>The Brixton Crossfire 500 Storr will be powered by a 486cc, parallel-twin motor...</p>
+                  <a href="#">Read More</a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="col-md-4">
+              <div class="news-card">
+                <img src="images3/image2.avif" alt="Kawasaki Ninja">
+                <div class="news-card-body">
+                  <h6>Kawasaki Ninja 1100SX price increased to Rs 14.42 lakh</h6>
+                  <div class="news-meta">By Rishabh Bhaskar · 4 hours ago</div>
+                  <p>The Kawasaki Ninja 1100SX has received a price hike following the introduction...</p>
+                  <a href="#">Read More</a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="col-md-4">
+              <div class="news-card">
+                <img src="images3/image3.avif" alt="Honda CB350C">
+                <div class="news-card-body">
+                  <h6>Honda CB350C Special Edition Launched at Rs. 2.02 Lakh</h6>
+                  <div class="news-meta">By Abhijeet Singh · 6 hours ago</div>
+                  <p>The retro-inspired motorcycle will be available across all Honda BigWing outlets...</p>
+                  <a href="#">Read More</a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- All News -->
+          <div class="mt-3">
+            <a href="#" class="fw-bold">All News &gt;</a>
+          </div>
+        </div>
+
+        <!-- REVIEWS Tab -->
+        <div class="tab-pane fade" id="reviews" role="tabpanel">
+          <p>Expert Reviews content goes here...</p>
+        </div>
+
+        <!-- VIDEOS Tab -->
+        <div class="tab-pane fade" id="videos" role="tabpanel">
+          <p>Videos content goes here...</p>
+        </div>
+
+      </div>
+</div>
+
+
+<!-- Footer Start -->
+<footer class="bg-light text-dark pt-5">
+  <div class="container">
+    <div class="row">
+
+      <!-- Services -->
+      <div class="col-md-3 mb-4">
+        <h6 class="fw-bold">Services</h6>
+        <ul class="list-unstyled">
+          <li><a href="#" class="text-decoration-none text-dark">Branding</a></li>
+          <li><a href="#" class="text-decoration-none text-dark">Design</a></li>
+          <li><a href="#" class="text-decoration-none text-dark">Marketing</a></li>
+          <li><a href="#" class="text-decoration-none text-dark">Advertisement</a></li>
+        </ul>
+      </div>
+
+      <!-- Company -->
+      <div class="col-md-3 mb-4">
+        <h6 class="fw-bold">Company</h6>
+        <ul class="list-unstyled">
+          <li><a href="#" class="text-decoration-none text-dark">About us</a></li>
+          <li><a href="#" class="text-decoration-none text-dark">Contact</a></li>
+          <li><a href="#" class="text-decoration-none text-dark">Jobs</a></li>
+          <li><a href="#" class="text-decoration-none text-dark">Press kit</a></li>
+        </ul>
+      </div>
+
+      <!-- Legal -->
+      <div class="col-md-3 mb-4">
+        <h6 class="fw-bold">Legal</h6>
+        <ul class="list-unstyled">
+          <li><a href="#" class="text-decoration-none text-dark">Terms of use</a></li>
+          <li><a href="#" class="text-decoration-none text-dark">Privacy policy</a></li>
+          <li><a href="#" class="text-decoration-none text-dark">Cookie policy</a></li>
+        </ul>
+      </div>
+
+      <!-- Logo & About -->
+      <div class="col-md-3 mb-4 text-md-end text-center">
+        <p class="mb-0 small">
+          ACME Industries Ltd.<br>
+          Providing reliable tech since 1992
+        </p>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Bottom Footer -->
+  <div class="bg-light border-top mt-3">
+    <div class="container py-3 d-flex flex-column flex-md-row justify-content-between align-items-center">
+      <p class="mb-2 mb-md-0 small">&copy; 2025 ACME Industries. All rights reserved.</p>
+      <div class="d-flex gap-3">
+        <a href="#" class="text-dark">
+          <i class="fab fa-twitter fa-lg"></i>
+        </a>
+        <a href="#" class="text-dark">
+          <i class="fab fa-youtube fa-lg"></i>
+        </a>
+        <a href="#" class="text-dark">
+          <i class="fab fa-facebook-f fa-lg"></i>
+        </a>
+      </div>
+    </div>
+  </div>
+</footer>
+<!-- Footer End -->
+
+
+
+
+
+
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+    crossorigin="anonymous"></script>
+</body>
+
+</html>

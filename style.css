@@ -1,0 +1,730 @@
+/* =========================
+   General Reset & Fonts
+========================= */
+body, html {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    scroll-behavior: smooth;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* =========================
+   Navbar Styles
+========================= */
+.navbar {
+    padding: 0.8rem 1.5rem;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.navbar-brand {
+    font-weight: 700;
+    font-size: 1.5rem;
+    color: #ff3e3e;
+}
+
+.navbar .btn.login-btn {
+    background-color: #ff3e3e;
+    color: #fff;
+    border-radius: 50px;
+    padding: 0.35rem 1rem;
+    transition: 0.3s;
+}
+
+.navbar .btn.login-btn:hover {
+    background-color: #e63636;
+}
+
+.search-container {
+    position: relative;
+}
+
+.search-container input {
+    padding-right: 2.5rem;
+}
+
+.search-container i {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #555;
+}
+
+/* =========================
+   Offcanvas Styles
+========================= */
+.offcanvas {
+    width: 280px;
+}
+
+.offcanvas .nav-link {
+    color: #333;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.offcanvas .nav-link:hover,
+.offcanvas .dropdown-item:hover {
+    color: #ff3e3e;
+}
+
+.download-section h6 {
+    font-weight: 600;
+}
+
+.download-section .download-btn {
+    width: 120px;
+    cursor: pointer;
+    transition: transform 0.3s;
+}
+
+.download-section .download-btn:hover {
+    transform: scale(1.05);
+}
+
+/* =========================
+   Hero Section
+========================= */
+.hero-section {
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('images3/home-top-banner-3.jpg') no-repeat center center/cover;
+    height: 60vh;
+}
+
+.hero-section h1 {
+    font-size: 3rem;
+    text-shadow: 1px 1px 10px rgba(0,0,0,0.6);
+}
+
+.hero-section p {
+    font-size: 1.2rem;
+}
+
+.search-box input {
+    border-radius: 50px;
+    padding: 0.5rem 1rem;
+}
+
+.search-box button {
+    border-radius: 50px;
+    padding: 0.5rem 1.5rem;
+}
+
+/* =========================
+   Tabs
+========================= */
+.nav-pills .nav-link {
+    border-radius: 50px;
+    padding: 0.5rem 1.5rem;
+    margin-right: 0.5rem;
+    transition: 0.3s;
+    color: #555;
+}
+
+.nav-pills .nav-link.active {
+    background-color: #ff3e3e;
+    color: #fff;
+}
+
+.nav-pills .nav-link:hover {
+    background-color: #ff3e3e33;
+}
+
+/* =========================
+   Buttons and Links
+========================= */
+.btn-link {
+    color: #555;
+    font-size: 1.1rem;
+}
+
+.btn-link:hover {
+    color: #ff3e3e;
+}
+
+/* =========================
+   Responsive Media Queries
+========================= */
+@media (max-width: 768px) {
+    .hero-section h1 {
+        font-size: 2rem;
+    }
+
+    .hero-section p {
+        font-size: 1rem;
+    }
+
+    .search-box {
+        flex-direction: column !important;
+    }
+
+    .search-box input {
+        margin-bottom: 0.5rem !important;
+    }
+}
+
+@media (max-width: 576px) {
+    .navbar .search-container {
+        display: none;
+    }
+
+    .navbar .d-flex.align-items-center.ms-auto {
+        gap: 0.5rem;
+    }
+
+    .offcanvas {
+        width: 100%;
+    }
+}
+
+
+/* =========================
+   Bike Cards Carousel
+========================= */
+.bike-card {
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.bike-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.3);
+}
+
+.bike-card img {
+    height: 180px;
+    object-fit: cover;
+}
+
+.bike-card .card-body {
+    text-align:left;
+    padding: 1rem;
+    background: rgb(241, 236, 236);
+}
+
+.bike-card .card-title {
+    font-weight:lighter;
+    color:#000;
+    margin-bottom: 0.5rem;
+}
+
+.bike-card .card-text {
+    font-size: 0.9rem;
+    color: #555;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+    .bike-card img {
+        height: 180px;
+    }
+}
+
+@media (max-width: 768px) {
+    .row.g-3 > .col-md-4 {
+        flex: 0 0 50%;
+        max-width: 50%;
+    }
+    .bike-card img {
+        height: 160px;
+    }
+}
+
+@media (max-width: 576px) {
+    .row.g-3 > .col-md-4 {
+        flex: 0 0 100%;
+        max-width: 100%;
+    }
+    .bike-card img {
+        height: 200px;
+    }
+}
+
+/* 🌟 Hero Section */
+.hero-section1 {
+  min-height: 60vh;
+  background: linear-gradient(rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.65)),
+    url("images3/get-final-price-banner.jpg") center/cover no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 50px 20px;
+}
+
+.hero-section1 h5 {
+  font-size: 2.2rem;
+  font-weight: 600;
+  margin-bottom: 20px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* 🌟 Search + Dropdown Container */
+.hero-section1 .one {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 25px;
+  border-radius: 15px;
+  backdrop-filter: blur(6px);
+  box-shadow: 0px 6px 18px rgba(0, 0, 0, 0.4);
+  max-width: 600px;
+  margin: 0 auto 20px;
+}
+
+/* 🔍 Search Box */
+.hero-search {
+  max-width: 500px;
+  margin: 0 auto 20px;
+  border-radius: 50px;
+  overflow: hidden;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.hero-search .input-group-text {
+  border: none;
+  font-size: 1.2rem;
+}
+
+.hero-search .form-control {
+  border: none;
+  font-size: 1rem;
+  padding: 12px 15px;
+}
+
+.hero-search .form-control:focus {
+  box-shadow: none;
+  outline: none;
+}
+
+/* 📍 Dropdown */
+.select-wrapper select {
+  border-radius: 12px;
+  padding: 12px;
+  font-size: 1rem;
+  font-weight: 500;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.25);
+  border: none;
+}
+
+.select-wrapper select:focus {
+  outline: none;
+  border: 2px solid #0d6efd;
+}
+
+/* ✨ Tagline */
+.hero-section1 p {
+  font-size: 1.1rem;
+  margin-top: 15px;
+  font-weight: 400;
+  color: #f1f1f1;
+}
+
+/* 📱 Responsive Design */
+@media (max-width: 768px) {
+  .hero-section1 h5 {
+    font-size: 1.8rem;
+  }
+
+  .hero-section1 p {
+    font-size: 1rem;
+  }
+
+  .hero-section1 .one {
+    padding: 20px;
+  }
+}
+
+/* General section spacing */
+#bikeCompareCarousel {
+  position: relative;
+}
+
+h3 {
+  font-weight: 600;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Card Styling */
+.bike-card,
+.card {
+  border-radius: 12px;
+  border: 1px solid #e0e0e0;
+  background: #fff;
+  box-shadow: 0px 3px 8px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0px 6px 15px rgba(0, 0, 0, 0.15);
+}
+
+/* Bike Images */
+.card img {
+  max-height: 140px;
+  object-fit: contain;
+}
+
+/* Card Text */
+.card h6 {
+  font-size: 16px;
+  font-weight: 600;
+  margin-top: 10px;
+}
+
+.card p {
+  margin: 0;
+  font-size: 14px;
+  color: #555;
+}
+
+/* VS Circle */
+.card .fw-bold {
+  background: #fff;
+  border: 2px solid #f05454;
+  color: #f05454;
+  border-radius: 50%;
+  width: 36px;
+  height: 36px;
+  line-height: 30px;
+  text-align: center;
+  font-size: 14px;
+  font-weight: 700;
+  margin: 0 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Compare Button */
+.card .btn {
+  border-radius: 25px;
+  font-size: 14px;
+  font-weight: 600;
+  padding: 6px 14px;
+  transition: all 0.3s ease;
+}
+
+.card .btn-outline-primary {
+  border: 1.5px solid #007bff;
+  color: #007bff;
+  background: #f8f9ff;
+}
+
+.card .btn-outline-primary:hover {
+  background: #007bff;
+  color: #fff;
+  box-shadow: 0 3px 10px rgba(0, 123, 255, 0.4);
+}
+
+/* Carousel Controls */
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  background-size: 100% 100%;
+  filter: invert(1) grayscale(100);
+  width: 35px;
+  height: 35px;
+}
+
+/* Responsive Styling */
+@media (max-width: 991px) {
+  .col-md-4 {
+    flex: 0 0 50%;
+    max-width: 50%;
+    margin-bottom: 20px;
+  }
+}
+
+@media (max-width: 576px) {
+  .col-md-4 {
+    flex: 0 0 100%;
+    max-width: 100%;
+  }
+
+  .card img {
+    max-height: 110px;
+  }
+}
+
+/* Container & Heading */
+.container h3 {
+  font-size: 2rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.container p.text-muted {
+  font-size: 0.95rem;
+  margin-bottom: 2rem;
+  color: #6c757d;
+  
+}
+
+/* Search Box */
+.input-group .form-control {
+  border-radius: 50px;
+  border: 1px solid #ced4da;
+  padding: 0.6rem 1rem;
+}
+
+.input-group-text {
+  background-color: #f8f9fa;
+  border-radius: 50px 0 0 50px;
+  border: 1px solid #ced4da;
+}
+
+.input-group-text i {
+  color: #6c757d;
+}
+
+/* Carousel Cards */
+.review-card {
+  background-color: #ffffff;
+  border-radius: 15px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+  padding: 1.5rem 1rem;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.review-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15);
+}
+
+.review-avatar {
+  width: 60px;
+  height: 60px;
+  background-color: #e9ecef;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 0.8rem auto;
+  font-size: 1.5rem;
+  color: #495057;
+}
+
+.review-card h6 {
+  margin: 0.5rem 0 0.2rem 0;
+  font-weight: 600;
+}
+
+.review-card p.text-muted {
+  font-size: 0.85rem;
+  margin-bottom: 0.5rem;
+  color: #6c757d;
+}
+
+/* Stars */
+.stars {
+  color: #ffc107;
+  font-size: 1rem;
+  margin-bottom: 0.5rem;
+}
+
+/* Review Text */
+.review-text {
+  font-size: 0.9rem;
+  color: #495057;
+  margin: 0.5rem 0 1rem 0;
+  height: 60px; /* optional to keep uniform card heights */
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Read More Link */
+.review-card a {
+  color: #0d6efd;
+  font-weight: 500;
+  text-decoration: none;
+  font-size: 0.9rem;
+  transition: color 0.3s;
+}
+
+.review-card a:hover {
+  color: #0a58ca;
+  text-decoration: underline;
+}
+
+/* Carousel Controls */
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  background-color: rgba(0, 0, 0, 0.5);
+  border-radius: 50%;
+  width: 45px;
+  height: 45px;
+}
+
+/* Responsive Cards */
+@media (max-width: 991px) {
+  .carousel-item .col-md-4 {
+    margin-bottom: 1.5rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .review-card {
+    padding: 1rem;
+  }
+
+  .review-text {
+    height: auto;
+  }
+
+  .carousel-inner {
+    text-align: center;
+  }
+}
+
+@media (max-width: 576px) {
+  .review-card {
+    margin: 0 auto;
+    max-width: 90%;
+  }
+}
+
+/* Section Heading */
+.container h4 {
+  font-size: 1.8rem;
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+  color: #212529;
+}
+
+/* Tabs */
+.nav-tabs {
+  border-bottom: 2px solid #dee2e6;
+}
+
+.nav-tabs .nav-link {
+  font-weight: 500;
+  color: #495057;
+  border: none;
+  padding: 0.6rem 1rem;
+  border-radius: 50px 50px 0 0;
+  transition: all 0.3s;
+}
+
+.nav-tabs .nav-link:hover {
+  background-color: #f8f9fa;
+}
+
+.nav-tabs .nav-link.active {
+  background-color: #0d6efd;
+  color: #fff;
+  font-weight: 600;
+  border-radius: 50px 50px 0 0;
+}
+
+/* Tab Content */
+.tab-content {
+  margin-top: 1.5rem;
+}
+
+/* News Card */
+.news-card {
+  background-color: #ffffff;
+  border-radius: 15px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.news-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15);
+}
+
+.news-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.news-card-body {
+  padding: 1rem;
+}
+
+.news-card-body h6 {
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: 0.4rem;
+  color: #212529;
+}
+
+.news-meta {
+  font-size: 0.8rem;
+  color: #6c757d;
+  margin-bottom: 0.8rem;
+}
+
+.news-card-body p {
+  font-size: 0.9rem;
+  color: #495057;
+  height: 60px; /* Optional: for uniform height */
+  overflow: hidden;
+  text-overflow: ellipsis;
+  margin-bottom: 0.8rem;
+}
+
+.news-card-body a {
+  text-decoration: none;
+  color: #0d6efd;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.news-card-body a:hover {
+  color: #0a58ca;
+  text-decoration: underline;
+}
+
+/* "All News" Link */
+.container a.fw-bold {
+  color: #0d6efd;
+  font-size: 0.95rem;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.container a.fw-bold:hover {
+  color: #0a58ca;
+  text-decoration: underline;
+}
+
+/* Responsive Cards */
+@media (max-width: 991px) {
+  .news-card {
+    margin-bottom: 1.5rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .news-card img {
+    height: 180px;
+  }
+
+  .news-card-body p {
+    height: auto;
+  }
+}
+
+@media (max-width: 576px) {
+  .news-card {
+    margin: 0 auto;
+    max-width: 95%;
+  }
+
+  .nav-tabs .nav-link {
+    font-size: 0.85rem;
+    padding: 0.5rem 0.8rem;
+  }
+}
+
+
+
